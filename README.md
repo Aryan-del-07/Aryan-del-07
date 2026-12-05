@@ -2,7 +2,7 @@
 
 Cloud & Full-Stack Engineer | CS Engineering Student at VIT
 
-I build scalable full-stack systems, cloud-native architectures, and AI-integrated applications. Currently focused on deepening my expertise in cloud infrastructure, CI/CD automation, and production DevOps workflows.
+I build scalable full stack systems, cloud native architectures, and AI-integrated applications. Currently focused on deepening my expertise in cloud infrastructure, CI/CD automation, and production DevOps workflows.
 
 ---
 
