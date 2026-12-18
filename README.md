@@ -1,60 +1,46 @@
-# Hi, I'm Aryan 👋
 
-Cloud & Full-Stack Engineer | CS Engineering Student at VIT
+# Hi, I'm Aryan Sahoo 👋
 
-I build scalable full stack systems, cloud native architectures, and AI-integrated applications. Currently focused on deepening my expertise in cloud infrastructure, CI/CD automation, and production DevOps workflows.
+**Cloud & DevOps | Full-Stack Development | Software Engineering**
 
----
-
-## What I Build & Do
-
-- **Cloud & Infrastructure:** Architecting highly available, secure multi-tier deployments on AWS (VPC, ALB, Auto Scaling, CloudFront, Route 53) and multi-cloud environments.
-- **Full-Stack Systems:** End-to-end web and cross-platform applications with automated deployment pipelines across Vercel, Railway, and Neon.
-- **AI Integration:** Building LLM-powered workflows, intelligent matching/rule engines, and agentic tools.
-- **DevOps & Automation:** Containerization with Docker and automated CI/CD workflows using GitHub Actions.
-
----
+Final-year Computer Science and Engineering student at VIT-AP University. Passionate about building scalable applications, cloud infrastructure, automated CI/CD pipelines, and cloud-native systems.
 
 ## Tech Stack
 
 | Category | Technologies |
-|----------|-------------|
-| **Cloud & DevOps** | AWS (EC2, RDS, S3, VPC, ALB, CloudFront, Route 53), GCP, Oracle Cloud, Docker, GitHub Actions, Linux |
-| **Languages** | TypeScript, JavaScript, Python, Java, C++, SQL, Dart|
-| **Backend & APIs** | Node.js, Express.js, REST APIs, Prisma |
-| **Frontend & Mobile** | React.js, Tailwind CSS, Vite, Flutter, HTML5, CSS3 |
-| **Databases** | PostgreSQL, MySQL, MongoDB, Firebase / Firestore|
-| **AI & ML** | Google Gemini API, LLM Workflows, Supervised ML|
-| **Tools** | Git, GitHub, Postman, VS Code, Power BI|
-
----
+|---|---|
+| Cloud | AWS, GCP, Oracle Cloud |
+| DevOps | Docker, Kubernetes, Helm, Argo CD, GitHub Actions, GitOps, CodeQL, Linux, NGINX |
+| Languages | Python, JavaScript, TypeScript, Java, C, C++, SQL, Dart |
+| Development | React, Node.js, Express.js, Flutter, Tailwind CSS, Prisma |
+| Databases | PostgreSQL, MongoDB, MySQL, Firebase |
+| AI & ML | Gemini API, LLM Workflows, Machine Learning |
 
 ## Featured Projects
 
-- **Studzens — Full-Stack EdTech Platform:** College discovery and admission analytics engine featuring a rule-based matching algorithm (Dream/Target/Safety tiers), built with React, Node.js, and PostgreSQL, with automated deployments across Vercel, Railway, and Neon.
-- **Grab&Go — Campus Food Ordering App:** Cross-platform Flutter & Firebase application with Student, Vendor, and Admin dashboards, role-based access control, QR pickup verification, and UPI payment deep links.
-- **Shoppie — Full-Stack E-Commerce:** MERN stack platform with Razorpay payment verification and a real-time admin sales analytics dashboard.
+- **[Shoppie](https://github.com/Aryan-del-07/Shoppie)** — MERN e-commerce platform with automated CI/CD, distroless Docker containers, Kubernetes, Helm, and Argo CD integration.
+- **[Grab&Go](https://github.com/avgeeeek/capstone)** — Campus food ordering application with Flutter, Firebase, atomic transactions, and secure QR pickup verification.
+- **[Studzen](https://studzens.vercel.app/)** — College discovery and guidance platform with an intelligent recommendation engine.
+- **DriveSense** — Intelligent driving-safety system with real-time sensing, safety scoring, and a connected monitoring dashboard.
 
----
+## Experience
 
-## Currently Deep-Diving Into
+**Cloud Intern — NullClass**
 
-- Advanced Cloud Architecture, Infrastructure as Code (IaC), and Kubernetes
-- Production CI/CD pipelines, container orchestration, and observability
-- AI agents and agentic system workflows
-- System design for high-availability distributed applications
+Designed and deployed multi-tier AWS infrastructure using EC2, VPC, RDS, ALB, Auto Scaling, CloudFront, ACM, and Route 53.
 
----
+## Achievements & Certifications
 
-## Certifications & Experience
+- Google Cloud Arcade Milestone Achiever
+- Oracle Cloud Infrastructure Foundations Associate
+- Docker Foundations Professional Certificate
+- Top 60 Projects — DriveSense, VIT-AP
+- Best Socially Relevant Project — IntelliRide
 
-- **Cloud Intern @ NullClass** — Architected and deployed a multi-tier AWS web application with ALB, Auto Scaling, CloudFront, Route 53, and ACM.
-- **Certifications:** Oracle Cloud Foundations Associate, Docker Foundations Professional Certificate, Generative AI (UpGrad / Microsoft), Supervised ML (Stanford / Coursera).
+## Currently Exploring
 
----
+Infrastructure as Code · Cloud-Native Architecture · Observability · Distributed Systems · AI Agents
 
 ## Connect
 
-- **GitHub:** [Aryan-del-07](https://github.com/Aryan-del-07)
-- **LinkedIn:** [Aryan Sahoo](https://www.linkedin.com/in/aryan-sahoo/)
-- **HackerRank:** [aryansahoo777](https://www.hackerrank.com/profile/aryansahoo777)
+[LinkedIn](https://www.linkedin.com/in/aryan-sahoo/) • [Email](mailto:aryansahoo777@gmail.com) • [HackerRank](https://www.hackerrank.com/profile/aryansahoo777)
